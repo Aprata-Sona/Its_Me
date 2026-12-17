@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aprata Sona · Enosis IT Solution</title>
+<meta name="claude:search" content="Personal portfolio of Aprata Sona, a software engineer and data analyst from Raipur, presenting Enosis IT Solution and its services. A slowly rotating 3D globe with orbiting satellites and rings sits behind the page; visitors browse services, projects, skills, education and contact details. Also known as a developer portfolio or IT company landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EAF2FB;--panel:#F7FAFF;--panel2:#D5E4F5;--text:#12263F;--muted:#4F6785;--accent:#1F5DB0;--warm:#5B9BD5;--border:#BFD3EA;--node:#3A78C2;--line:#9DBEE0;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#EAF2FB;--panel:#F7FAFF;--panel2:#D5E4F5;--text:#12263F;--muted:#4F6785;--accent:#1F5DB0;--warm:#5B9BD5;--border:#BFD3EA;--node:#3A78C2;--line:#9DBEE0;color-scheme:light}}
+:root[data-theme="dark"]{--bg:#EAF2FB;--panel:#F7FAFF;--panel2:#D5E4F5;--text:#12263F;--muted:#4F6785;--accent:#1F5DB0;--warm:#5B9BD5;--border:#BFD3EA;--node:#3A78C2;--line:#9DBEE0;color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.06rem/1.65 "Source Sans 3",system-ui,sans-serif;overflow-x:hidden}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,header,footer{position:relative;z-index:1}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.08;margin:0}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+nav .wrap{display:flex;gap:20px;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+nav b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.15rem}
+nav div{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover,nav a:focus-visible{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--warm);outline-offset:3px;border-radius:6px}
+.hero{min-height:88vh;display:flex;align-items:center;padding:70px 0}
+.hero h1{font-size:clamp(2.8rem,9vw,6.4rem);font-weight:800;letter-spacing:-.03em;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero p.role{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(1.2rem,3vw,1.7rem);color:var(--accent);margin:14px 0 18px;animation:rise .9s .15s both}
+.hero p.lead{max-width:56ch;color:var(--muted);animation:rise .9s .3s both}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;animation:rise .9s .45s both}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.p{background:var(--accent);color:var(--bg)}
+.btn.s{color:var(--accent)}
+.btn:hover{transform:translateY(-2px)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+section{padding:72px 0}
+section>.wrap>h2{font-size:clamp(1.9rem,5vw,3rem);margin-bottom:10px}
+.sub{color:var(--muted);max-width:60ch;margin:0 0 34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;perspective:1000px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:24px;transform-style:preserve-3d;transition:transform .15s ease-out,border-color .2s;will-change:transform}
+.card:hover{border-color:var(--accent)}
+.card h3{font-size:1.25rem;margin-bottom:8px;transform:translateZ(30px)}
+.card p{margin:0;color:var(--muted);font-size:1rem;transform:translateZ(14px)}
+.ico{width:46px;height:46px;border-radius:12px;background:var(--panel2);display:grid;place-items:center;margin-bottom:16px;transform:translateZ(40px)}
+.ico svg{width:24px;height:24px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.proj{border-left:4px solid var(--warm)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;transform:translateZ(14px)}
+.tags span,.chips span{background:var(--panel2);border:1px solid var(--border);border-radius:999px;padding:4px 12px;font-size:.88rem}
+.skills{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.skills h3{font-size:1.1rem;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.edu{list-style:none;margin:0;padding:0;border-left:2px solid var(--border)}
+.edu li{padding:0 0 22px 22px;position:relative}
+.edu li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.edu b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.15rem}
+.edu span{display:block;color:var(--muted)}
+.contact{display:grid;gap:12px;font-size:1.1rem}
+.contact a{color:var(--accent);font-weight:600;text-decoration:none}
+.contact a:hover{text-decoration:underline}
+footer{padding:36px 0 50px;color:var(--muted);border-top:1px solid var(--border);font-size:.95rem}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<nav><div class="wrap"><b>Enosis IT Solution</b>
+<div><a href="#services">Services</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
+<header class="hero"><div class="wrap">
+<h1>Aprata Sona</h1>
+<p class="role">Software Engineer &amp; Data Analyst at Enosis IT Solution</p>
+<p class="lead">Enosis IT Solution builds intelligent software, automates business workflows and improves online presence, so technology solves real problems and delivers efficient, scalable results.</p>
+<div class="btns"><a class="btn p" href="#services">See our services</a><a class="btn s" href="#contact">Get in touch</a></div>
+</div></header>
+<main>
+<section id="services"><div class="wrap">
+<h2>What Enosis IT Solution does</h2>
+<p class="sub">One team for design, code, data, cloud and marketing, so your project doesn’t get passed between vendors.</p>
+<div class="grid">
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div><h3>Software &amp; web development</h3><p>Full stack apps, responsive websites and APIs, with frontends connected to backends and databases.</p></div>
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/><path d="M6 9v3h12V9M12 12v3"/></svg></div><h3>System design</h3><p>Scalable architectures for multi-branch businesses, with roles, data flow and security planned up front.</p></div>
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>AI solutions &amp; automation</h3><p>AI tools and workflow automation that cut manual work and speed up decisions.</p></div>
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Data analytics</h3><p>Large datasets turned into trends, reports and business insight, including G-Suite based flow systems.</p></div>
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M7 18a5 5 0 010-10 6 6 0 0111.5 1.5A4.5 4.5 0 0118 18z"/></svg></div><h3>DevOps &amp; cloud</h3><p>VPS setup, database hosting, deployments and storage, so what we build stays online.</p></div>
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 11v2l13 5V6zM16 9a3 3 0 010 6M6 14l1 6h3l-1-5"/></svg></div><h3>Digital marketing</h3><p>Social media management, SEO and campaigns that grow audience and engagement.</p></div>
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg></div><h3>Graphics &amp; UI/UX design</h3><p>Brand graphics, video content and clean interfaces people find easy to use.</p></div>
+</div></div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Recent work</h2>
+<p class="sub">Systems built end to end, from database to screen.</p>
+<div class="grid">
+<div class="card proj"><h3>Multi-branch audit platform</h3><p>Stock audit software for 25 branches with Admin, Back Office and Auditor roles. Branch data syncs from Google Sheets, auditors verify products with photos, and AI helps check counts.</p><div class="tags"><span>Node.js</span><span>React</span><span>PostgreSQL</span><span>Cloudflare R2</span><span>Gemini API</span></div></div>
+<div class="card proj"><h3>Face attendance system</h3><p>Employees enrol their face once, then check in and out by face detection. Shift, branch and payroll details live in one employee database.</p><div class="tags"><span>Python</span><span>PostgreSQL</span><span>Face detection</span></div></div>
+<div class="card proj"><h3>Resort website</h3><p>A main home page plus three resort pages with a forest green and amber brand theme and a full booking flow.</p><div class="tags"><span>Web design</span><span>UI/UX</span><span>3D presentation</span></div></div>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills &amp; tools</h2>
+<p class="sub">&nbsp;</p>
+<div class="skills">
+<div><h3>Languages</h3><div class="chips"><span>Python</span><span>Java</span><span>C</span><span>C++</span><span>JavaScript</span></div></div>
+<div><h3>Full stack</h3><div class="chips"><span>Node.js</span><span>Express</span><span>React (Vite)</span><span>REST APIs</span><span>JWT auth</span></div></div>
+<div><h3>Data &amp; cloud</h3><div class="chips"><span>PostgreSQL</span><span>Google Apps Script</span><span>VPS</span><span>Vercel</span><span>GitHub</span></div></div>
+<div><h3>AI &amp; automation</h3><div class="chips"><span>Google AI tools</span><span>GitHub Copilot</span><span>ChatGPT</span><span>n8n</span><span>Lovable</span></div></div>
+</div></div></section>
+
+<section id="education"><div class="wrap">
+<h2>Education</h2><p class="sub">&nbsp;</p>
+<ul class="edu">
+<li><b>B.Tech, Computer Science &amp; Engineering</b><span>CSVTU University, 2022–2026</span></li>
+<li><b>Diploma, Computer Science &amp; Engineering</b><span>UPU Government Polytechnic, 2019–2021</span></li>
+<li><b>High School</b><span>St. Charles Higher Secondary School, Basna, 2017–2018</span></li>
+</ul></div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Let’s build something</h2>
+<p class="sub">Tell us what your business needs. English and Hindi both work.</p>
+<div class="contact">
+<div>Email: <a href="mailto:aprataangel05@gmail.com">aprataangel05@gmail.com</a></div>
+<div>Phone: <a href="tel:+919109873516">91098 73516</a></div>
+<div>Location: Raipur, Chhattisgarh 492001</div>
+<div><a href="http://www.linkedin.com/in/aprata-sona-00b1852ba" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Aprata-Sona" target="_blank" rel="noopener">GitHub</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Enosis IT Solution · Aprata Sona</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var cv=document.getElementById('bg');
+try{
+var cs=getComputedStyle(document.documentElement);
+var nodeC=cs.getPropertyValue('--node').trim()||'#4FD1E8',lineC=cs.getPropertyValue('--line').trim()||'#3C5F86';
+var r=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+r.setPixelRatio(Math.min(devicePixelRatio,2));
+var sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(55,1,.1,100);cam.position.z=14;
+var g=new THREE.Group();sc.add(g);
+var warmC=cs.getPropertyValue('--warm').trim()||'#FFC247',spin=[];
+var core=new THREE.Mesh(new THREE.IcosahedronGeometry(2.2,3),new THREE.MeshBasicMaterial({color:nodeC,wireframe:true,transparent:true,opacity:.7}));
+g.add(core);
+for(var j=0;j<14;j++){var pv=new THREE.Group(),sat=new THREE.Mesh(new THREE.OctahedronGeometry(.3),new THREE.MeshBasicMaterial({color:warmC}));
+sat.position.x=3.6+Math.random()*3.2;pv.rotation.set(Math.random()*3,Math.random()*3,Math.random()*3);pv.add(sat);g.add(pv);spin.push(pv)}
+for(var i=0;i<2;i++){var ring=new THREE.Mesh(new THREE.TorusGeometry(4.2+i*1.6,.025,8,140),new THREE.MeshBasicMaterial({color:lineC}));
+ring.rotation.set(1.2+i*.5,i*.9,0);g.add(ring);spin.push(ring)}
+var dust=new Float32Array(900);for(var d=0;d<900;d++)dust[d]=(Math.random()-.5)*26;
+var dg=new THREE.BufferGeometry();dg.setAttribute('position',new THREE.BufferAttribute(dust,3));
+g.add(new THREE.Points(dg,new THREE.PointsMaterial({color:warmC,size:.05})));
+function size(){r.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();g.position.x=innerWidth>800?3.2:0}
+size();addEventListener('resize',size);
+var mx=0,my=0,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+function frame(){
+var sy=scrollY/Math.max(1,document.body.scrollHeight-innerHeight);
+if(!reduce){g.rotation.y+=.0022;core.rotation.x+=.006;core.rotation.y+=.004;for(var k=0;k<spin.length;k++){spin[k].rotation.x+=.004*(k%2?1:-1);spin[k].rotation.z+=.005}}
+g.rotation.x+=((my*.6+sy*1.2)-g.rotation.x)*.05;
+cam.position.x+=(mx*2-cam.position.x)*.05;
+cam.position.z=14-sy*4;cam.lookAt(0,0,0);
+r.render(sc,cam);requestAnimationFrame(frame)}
+frame();
+}catch(e){cv.style.display='none'}
+// 3D tilt on cards
+document.querySelectorAll('.card').forEach(function(c){
+c.addEventListener('pointermove',function(e){var b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;
+c.style.transform='rotateY('+(x*14)+'deg) rotateX('+(-y*14)+'deg) translateZ(8px)'});
+c.addEventListener('pointerleave',function(){c.style.transform=''})});
+})();
+</script>
+</body>
+</html>
